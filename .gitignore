@@ -1,0 +1,5 @@
+tools/sid2sax-prototype/sidrun
+tools/sid2sax-prototype/in/
+tools/sid2sax-prototype/logs/
+tools/sid2sax-prototype/out/
+__pycache__/
