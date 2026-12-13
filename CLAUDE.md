@@ -87,7 +87,9 @@ overwritten. **Two-digit years: 20xx if that year has already happened, else 19x
 - Each part has its own TEM/UTL, shared by its three voices.
 
 ## Test files (ask Chris; third-party ones are not in this repo)
-- `testdata/SIDAMPANTHEM.SAX` (newest, 2026-12-13: stereo, lyrics, redrawn DJ Wags Koala, crop 0; track 1).
+- `testdata/SIDAMPANTHEM.SAX` (newest, 2026-12-13: stereo, lyrics, redrawn DJ Wags Koala, crop 0; track 1) and
+  `testdata/JOHNNYBGOODE.SAX` (stereo, lyrics, no PI, no ME; track 2). Chris: third-party songs are fine to
+  keep here unless someone objects; if a complaint comes, drop that song.
 - `sidamp-cbm/samples/`: ROLLCALL8.SAX (8 parts, MX 3-4 center), an older SIDAMPANTHEM.SAX (crop 1), JOHNNYBGOODE.SAX (stereo, lyrics, no PI, no ME; track 2).
 - The nine .SAX test songs and the CGSC folders (DC Star / DC Star and Cpr / DC Starr): long names,
   PETSCII-art title cards (center a card as one block, never line by line).
