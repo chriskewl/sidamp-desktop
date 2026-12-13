@@ -86,9 +86,9 @@ overwritten. **Two-digit years: 20xx if that year has already happened, else 19x
   The Android app already does this.
 - Each part has its own TEM/UTL, shared by its three voices.
 
-## Test files (ask Chris; not in this repo)
-- `sidamp-cbm/samples/`: ROLLCALL8.SAX (8 parts, MX 3-4 center), SIDAMPANTHEM.SAX (stereo, lyrics, DJ Wags
-  Koala with crop byte; track 1), JOHNNYBGOODE.SAX (stereo, lyrics, no PI, no ME; track 2).
+## Test files (ask Chris; third-party ones are not in this repo)
+- `testdata/SIDAMPANTHEM.SAX` (newest, 2026-12-13: stereo, lyrics, redrawn DJ Wags Koala, crop 0; track 1).
+- `sidamp-cbm/samples/`: ROLLCALL8.SAX (8 parts, MX 3-4 center), an older SIDAMPANTHEM.SAX (crop 1), JOHNNYBGOODE.SAX (stereo, lyrics, no PI, no ME; track 2).
 - The nine .SAX test songs and the CGSC folders (DC Star / DC Star and Cpr / DC Starr): long names,
   PETSCII-art title cards (center a card as one block, never line by line).
 - Multi-song .SID tests, by Noelle Aman, **used with permission**: `SID-Quarx for C64` (2025, 6 songs, PAL
